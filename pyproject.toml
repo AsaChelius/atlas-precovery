@@ -1,0 +1,24 @@
+[project]
+name = "atlas-precovery"
+version = "0.1.0"
+description = "ATLAS forced-photometry precovery scanner; reproduces the 3I/ATLAS detection history"
+readme = "README.md"
+authors = [
+    { name = "AsaChelius", email = "157191059+AsaChelius@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "astropy>=7.2.0",
+    "astroquery>=0.4.11",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "requests>=2.33.1",
+]
+
+[project.scripts]
+atlas-precovery = "atlas_precovery:main"
+
+[build-system]
+requires = ["uv_build>=0.11.11,<0.12.0"]
+build-backend = "uv_build"
